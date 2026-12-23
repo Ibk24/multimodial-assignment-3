@@ -199,6 +199,7 @@ body {
 .blog-entry-full{
     display: none;
     background-color:bisque;
+    height: 200px;
 }
 
 .img-entry{
